@@ -1,0 +1,34 @@
+Session Summary
+---------------
+- Completed proteome length analysis
+- Identified longest protein (RTX toxin)
+- Installed BLAST+
+- Downloaded human proteome dataset
+- Next step: create BLAST database
+
+Session Summary
+
+Organism: Acinetobacter baumannii
+
+Initial proteome size: 3765 proteins
+Human homologs found: 985
+Pathogen-specific proteins: 2780
+
+Steps completed:
+- Proteome statistics
+- Protein length analysis
+- Longest protein investigation
+- BLAST setup
+- Host homology filtering
+
+
+Initial proteome size: 3765 proteins
+Human homologs removed: 985
+Proteins <100 aa removed: 360
+Final filtered set: 2420 proteins
+
+Steps completed:
+- Proteome statistics
+- Protein length distribution
+- Host homology filtering (BLAST)
+- Removal of short proteins
