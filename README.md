@@ -4,6 +4,9 @@ Drug target identification using subtractive proteomics
 
 ## Organism
 Acinetobacter baumannii
+Data Source:
+UniProt - Acinetobacter baumannii proteome
+(Link: [https://www.uniprot.org/](https://www.uniprot.org/uniprotkb/D0C8B6/entry))
 
 ## Objective
 To identify potential drug targets using a subtractive proteomics approach.
